@@ -1,7 +1,7 @@
 [build]
   base = "."
   publish = "client/dist"
-  command = "npm --prefix client install && npm --prefix client run build && npm --prefix server install"
+  command = "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install --omit=dev"
 
 [functions]
   directory = "netlify/functions"
